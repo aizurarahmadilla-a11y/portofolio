@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil pribadi dan portofolio mahasiswa Pendidikan Teknik Informatika.">
+  <title>Profil & Portofolio | Aizura Rahma Dilla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="#home">AR<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#education">Pendidikan</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Portofolio</a></li>
+        <li><a class="nav-contact" href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> PROFIL PRIBADI & PORTOFOLIO</p>
+          <h1>Halo, saya<br><span>Aizura Rahma Dilla.</span></h1>
+          <p class="hero-subtitle">Mahasiswa Pendidikan Teknik Informatika</p>
+          <p class="hero-text">Saya tertarik pada dunia teknologi, pemrograman, dan pengembangan website. Saya senang mempelajari hal baru serta mengembangkan ide menjadi karya digital yang bermanfaat.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Lihat Portofolio <span>↗</span></a>
+            <a class="button button-outline" href="#about">Kenali Saya</a>
+          </div>
+          <div class="hero-note"><span>✦</span> Terus belajar, berkembang, dan berkarya.</div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img id="profilePhoto" src="assets/foto-beranda.webp" alt="Foto profil Aizura" onerror="this.style.display='none';document.getElementById('photoPlaceholder').style.display='flex';">
+            <div class="photo-placeholder" id="photoPlaceholder"><span>AR</span><small>Tambahkan foto profil</small></div>
+          </div>
+          <div class="floating-card card-top"><span>♡</span><div><strong>Creative learner</strong><small>Always growing</small></div></div>
+          <div class="floating-card card-bottom"><span>✧</span><div><strong>Informatika</strong><small>Technology & creativity</small></div></div>
+          <div class="blob"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>PADANG, INDONESIA</span><span>SCROLL UNTUK MELIHAT LEBIH LANJUT ↓</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">01 — TENTANG SAYA</p>
+          <h2>Mengenal saya<br><span>lebih dekat.</span></h2>
+        </div>
+        <div class="about-content">
+          <p class="lead">Saya adalah mahasiswa Universitas Negeri Padang yang sedang menempuh pendidikan di bidang Pendidikan Teknik Informatika.</p>
+          <p>Saya memiliki ketertarikan dalam pengembangan website dan teknologi informasi. Bagi saya, proses belajar bukan hanya memahami teori, tetapi juga mencoba, membuat proyek, dan mencari solusi dari setiap tantangan.</p>
+          <div class="facts">
+            <div><small>Nama</small><strong>Aizura Rahma Dilla</strong></div>
+            <div><small>Asal</small><strong>Kerinci, Jambi</strong></div>
+            <div><small>Fakultas</small><strong>Fakultas Teknik</strong></div>
+            <div><small>Program Studi</small><strong>Pendidikan Teknik Informatika</strong></div>
+            <div><small>Hobi</small><strong>Olahraga, terutama voli</strong></div>
+            <div><small>Minat</small><strong>Web development & teknologi</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <p class="eyebrow">02 — PENDIDIKAN</p>
+        <h2>Perjalanan <span>akademik.</span></h2>
+        <div class="education-list">
+          <article class="edu-card"><div class="edu-info"><small>PERGURUAN TINGGI · SAAT INI</small><h3>Universitas Negeri Padang</h3><p>Fakultas Teknik</p><p>Program Studi Pendidikan Teknik Informatika</p><span class="tag">Mahasiswa</span></div></article>
+          <article class="edu-card"><div class="edu-info"><small>PENDIDIKAN MENENGAH ATAS</small><h3>SMA Negeri 4 Kerinci</h3><p>Riwayat pendidikan tingkat SMA.</p></div></article>
+          <article class="edu-card"><div class="edu-info"><small>PENDIDIKAN MENENGAH PERTAMA</small><h3>SMP Negeri 1 Kerinci</h3><p>Riwayat pendidikan tingkat SMP.</p></div></article>
+          <article class="edu-card"><div class="edu-info"><small>PENDIDIKAN DASAR</small><h3>SD Negeri /III Koto Beringin</h3><p>Riwayat pendidikan tingkat SD.</p></div></article>
+        </div>
+        <p class="education-note">Tahun masuk dan tahun lulus belum dicantumkan karena belum diberikan.</p>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <p class="eyebrow">03 — KEAHLIAN</p>
+        <h2>Teknologi yang <span>dipelajari.</span></h2>
+        <p class="section-intro">Berikut beberapa bahasa pemrograman dan teknologi yang sedang saya pelajari dan kembangkan.</p>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">5</div><h3>HTML</h3><p>Menyusun struktur halaman website.</p></article>
+          <article class="skill-card"><div class="skill-icon">✳</div><h3>CSS</h3><p>Mengatur tampilan dan tata letak website.</p></article>
+          <article class="skill-card"><div class="skill-icon">₱</div><h3>PHP</h3><p>Mempelajari pemrograman web sisi server.</p></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3>MySQL</h3><p>Mengelola data menggunakan basis data.</p></article>
+          <article class="skill-card"><div class="skill-icon">☕</div><h3>Java</h3><p>Mempelajari pemrograman berorientasi objek.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="projects-heading"><div><p class="eyebrow">04 — PORTOFOLIO</p><h2>Beberapa karya <span>saya.</span></h2></div><p class="section-intro">Kumpulan proyek dan latihan yang dibuat selama proses belajar. Silakan ganti contoh ini dengan proyek asli yang ingin ditampilkan.</p></div>
+        <div class="projects-grid">
+          <article class="project-card"><div class="project-art art-one"><span>WEB</span><i>✦</i></div><div class="project-info"><small>WEB DEVELOPMENT</small><h3>Website Profil Pribadi</h3><p>Website untuk memperkenalkan identitas, keahlian, dan karya dalam satu halaman.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+          <article class="project-card"><div class="project-art art-two"><span>DATA</span><i>⌘</i></div><div class="project-info"><small>DATABASE</small><h3>Website Monitoring PjBL</h3><p>Proyek website untuk mendukung pemantauan kegiatan Project Based Learning.</p><div class="project-tags"><span>PHP</span><span>MySQL</span><span>CSS</span></div></div></article>
+          <article class="project-card"><div class="project-art art-three"><span>CODE</span><i>{ }</i></div><div class="project-info"><small>PROGRAMMING</small><h3>Program Java</h3><p>Contoh latihan logika pemrograman dan konsep dasar pemrograman berorientasi objek.</p><div class="project-tags"><span>Java</span><span>OOP</span></div></div></article>
+        </div>
+        <p class="project-disclaimer">Catatan: kartu di atas merupakan contoh awal, bukan klaim proyek yang sudah dipublikasikan.</p>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-box">
+        <p class="eyebrow">05 — KONTAK</p>
+        <h2>Mari terhubung<br><span>dan berbagi ide.</span></h2>
+        <p>Saya terbuka untuk bertukar informasi, belajar bersama, dan berdiskusi seputar teknologi.</p>
+        <div class="contact-actions">
+          <a class="button button-light" id="emailLink" href="mailto:">Kirim Email ↗</a>
+          <span class="contact-placeholder">Email belum diisi</span><span class="contact-placeholder">WhatsApp belum diisi</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">AR<span>.</span></a><p>© <span id="year"></span> Aizura Rahma Dilla. Dibuat dengan semangat belajar.</p><a href="#home">Kembali ke atas ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
